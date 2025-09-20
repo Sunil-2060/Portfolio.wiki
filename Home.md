@@ -1,5 +1,8 @@
 Troubleshooting Legacy VB6 Applications
+
 Debugging, troubleshooting, optimizing old applications written in Microsoft Visual Basic ver. 5 or ver. 6
+
+
 I’ve been working with Visual Basic 6 for over 25 years, delivering enterprise-grade applications across legal, printing, and administrative domains. My portfolio includes systems like LawSmith (legal document automation), PrintOffice (commercial print job management), and DocumentSmith (enterprise document lifecycle management)—each built in VB6 and still actively maintained.
 These applications span 50+ database tables, 100+ reports, and integrate with SQL Server, Access, and Crystal Reports. I’ve developed everything from dynamic form logic and custom report engines to COM-based integrations and file system automation. My VB6 codebase is structured for maintainability, with reusable modules and clear separation of concerns, making long-term support and feature extension seamless.
 
